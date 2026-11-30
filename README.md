@@ -91,8 +91,8 @@ Because Amazon's `robots.txt` blocks ChatGPT's live browsing agent, ChatGPT read
 
 Explore the full daily dataset (24,900+ tracked ASINs, 1,000 Brand Hubs, 2,500 Brand-vs-Brand matchups, and 200 Amazon US Best Sellers categories) interactively on [ParseShelf](https://parseshelf.com/best-sellers/):
 
-- **Official MCP Server v2.0 (6 free read-only tools, no auth):** [](https://github.com/offx366/parseshelf-mcp) · Remote endpoint  · [Setup Guide](https://parseshelf.com/amazon-mcp-server/)
-- **Free Public ASIN JSON API (CORS , zero auth):** [](https://parseshelf.com/api/v1/public/asin-badge/B015TKUPIC.json) — 30-day price & BSR points, empirical monthly units, 2026 FBA net payout, and 14-day ChatGPT/Claude/Perplexity lookups
+- **Official MCP Server v2.0 (6 free read-only tools, no auth):** [`io.github.offx366/parseshelf-mcp`](https://github.com/offx366/parseshelf-mcp) · Remote endpoint `https://parseshelf.com/mcp` · [Setup Guide](https://parseshelf.com/amazon-mcp-server/)
+- **Free Public ASIN JSON API (CORS `*`, zero auth):** [`GET /api/v1/public/asin-badge/B015TKUPIC.json`](https://parseshelf.com/api/v1/public/asin-badge/B015TKUPIC.json) — 30-day price & BSR points, empirical monthly units, 2026 FBA net payout, and 14-day ChatGPT/Claude/Perplexity lookups
 - **Amazon AI Shopping Visibility Index (ChatGPT, Claude & Perplexity):** [parseshelf.com/best-sellers/ai-visibility/](https://parseshelf.com/best-sellers/ai-visibility/)
 - **Free Amazon Price History & BSR Tracker (Keepa Alternative):** [parseshelf.com/best-sellers/price-history/](https://parseshelf.com/best-sellers/price-history/)
 - **Amazon Wholesale Brand Finder & HHI Monopoly Index (SmartScout Alternative):** [parseshelf.com/best-sellers/wholesale-brands/](https://parseshelf.com/best-sellers/wholesale-brands/)
