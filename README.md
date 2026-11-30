@@ -86,3 +86,15 @@ Because Amazon's `robots.txt` blocks ChatGPT's live browsing agent, ChatGPT read
 | [Anker](https://parseshelf.com/best-sellers/brand/anker/) | 49 | #1 | **71** |
 
 *Notes: Best Sellers ranks are observed public list positions on Amazon.com. Sales estimates are calibrated on observed public Amazon past-month unit floor badges (`bs_bought`). ChatGPT lookup counts reflect verified `ChatGPT-User` page fetches to ParseShelf, not recommendations or sales. ParseShelf is not affiliated with Amazon or OpenAI.*
+
+## Free Live Tools, Public JSON API & Official MCP Server
+
+Explore the full daily dataset (24,900+ tracked ASINs, 1,000 Brand Hubs, 2,500 Brand-vs-Brand matchups, and 200 Amazon US Best Sellers categories) interactively on [ParseShelf](https://parseshelf.com/best-sellers/):
+
+- **Official MCP Server v2.0 (6 free read-only tools, no auth):** [](https://github.com/offx366/parseshelf-mcp) · Remote endpoint  · [Setup Guide](https://parseshelf.com/amazon-mcp-server/)
+- **Free Public ASIN JSON API (CORS , zero auth):** [](https://parseshelf.com/api/v1/public/asin-badge/B015TKUPIC.json) — 30-day price & BSR points, empirical monthly units, 2026 FBA net payout, and 14-day ChatGPT/Claude/Perplexity lookups
+- **Amazon AI Shopping Visibility Index (ChatGPT, Claude & Perplexity):** [parseshelf.com/best-sellers/ai-visibility/](https://parseshelf.com/best-sellers/ai-visibility/)
+- **Free Amazon Price History & BSR Tracker (Keepa Alternative):** [parseshelf.com/best-sellers/price-history/](https://parseshelf.com/best-sellers/price-history/)
+- **Amazon Wholesale Brand Finder & HHI Monopoly Index (SmartScout Alternative):** [parseshelf.com/best-sellers/wholesale-brands/](https://parseshelf.com/best-sellers/wholesale-brands/)
+- **Amazon Keyword SERP & Sponsored PPC Ad Spy:** [parseshelf.com/best-sellers/ad-spy/](https://parseshelf.com/best-sellers/ad-spy/)
+- **Chrome Extension v2.0 (Free Keepa + AI Demand Overlay + CSV Export):** [offx366/parseshelf-amazon-search-to-csv](https://github.com/offx366/parseshelf-amazon-search-to-csv)
