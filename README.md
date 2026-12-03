@@ -1,6 +1,6 @@
 # Amazon US Best Sellers, Sales Benchmarks & ChatGPT Shopping Demand Daily Dataset (2026)
 
-Updated automatically every day from [ParseShelf](https://parseshelf.com/best-sellers/) (**Latest snapshot: `2026-12-02`**).
+Updated automatically every day from [ParseShelf](https://parseshelf.com/best-sellers/) (**Latest snapshot: `2026-12-03`**).
 
 ## Quick Start: Google Sheets (`=IMPORTDATA`) & Python (`pandas`)
 
@@ -41,21 +41,21 @@ This repository publishes free daily CSV datasets of:
 
 | Department | Rank #1 / mo | Top-10 Avg / mo | Rank #100 / mo | Median Price | FBA Fees |
 |---|---:|---:|---:|---:|---|
-| [Health & Household](https://parseshelf.com/best-sellers/hpc/sales-estimator/) | 92,250+ | 59,575+ | 25,400+ | $17.20 | [FBA Calc](https://parseshelf.com/best-sellers/hpc/fba-calculator/) |
-| [Beauty & Personal Care](https://parseshelf.com/best-sellers/beauty/sales-estimator/) | 42,200+ | 38,898+ | 11,650+ | $17.01 | [FBA Calc](https://parseshelf.com/best-sellers/beauty/fba-calculator/) |
-| [Grocery & Gourmet Food](https://parseshelf.com/best-sellers/grocery/sales-estimator/) | 34,550+ | 31,559+ | 9,500+ | $9.97 | [FBA Calc](https://parseshelf.com/best-sellers/grocery/fba-calculator/) |
-| [Office Products](https://parseshelf.com/best-sellers/office-products/sales-estimator/) | 28,600+ | 27,618+ | 7,900+ | $19.95 | [FBA Calc](https://parseshelf.com/best-sellers/office-products/fba-calculator/) |
-| [Home & Kitchen](https://parseshelf.com/best-sellers/home-garden/sales-estimator/) | 28,150+ | 26,053+ | 7,750+ | $24.99 | [FBA Calc](https://parseshelf.com/best-sellers/home-garden/fba-calculator/) |
-| [Pet Supplies](https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/) | 19,200+ | 17,412+ | 5,300+ | $14.99 | [FBA Calc](https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/) |
-| [Baby](https://parseshelf.com/best-sellers/baby-products/sales-estimator/) | 17,700+ | 16,778+ | 4,900+ | $21.98 | [FBA Calc](https://parseshelf.com/best-sellers/baby-products/fba-calculator/) |
-| [Tools & Home Improvement](https://parseshelf.com/best-sellers/hi/sales-estimator/) | 18,450+ | 14,750+ | 5,100+ | $19.79 | [FBA Calc](https://parseshelf.com/best-sellers/hi/fba-calculator/) |
-| [Patio, Lawn & Garden](https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/) | 11,000+ | 12,521+ | 3,050+ | $29.12 | [FBA Calc](https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/) |
-| [Sports & Outdoors](https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/) | 13,350+ | 12,429+ | 3,650+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/) |
-| [Toys & Games](https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/) | 15,850+ | 11,680+ | 4,350+ | $23.74 | [FBA Calc](https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/) |
-| [Kitchen & Dining](https://parseshelf.com/best-sellers/kitchen/sales-estimator/) | 11,900+ | 9,708+ | 3,300+ | $21.99 | [FBA Calc](https://parseshelf.com/best-sellers/kitchen/fba-calculator/) |
-| [Clothing, Shoes & Jewelry](https://parseshelf.com/best-sellers/fashion/sales-estimator/) | 9,000+ | 9,538+ | 2,450+ | $18.19 | [FBA Calc](https://parseshelf.com/best-sellers/fashion/fba-calculator/) |
-| [Arts, Crafts & Sewing](https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/) | 8,100+ | 9,457+ | 2,250+ | $12.99 | [FBA Calc](https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/) |
-| [Automotive](https://parseshelf.com/best-sellers/automotive/sales-estimator/) | 8,850+ | 8,573+ | 2,450+ | $18.99 | [FBA Calc](https://parseshelf.com/best-sellers/automotive/fba-calculator/) |
+| [Health & Household](https://parseshelf.com/best-sellers/hpc/sales-estimator/) | 90,850+ | 61,404+ | 25,000+ | $16.00 | [FBA Calc](https://parseshelf.com/best-sellers/hpc/fba-calculator/) |
+| [Beauty & Personal Care](https://parseshelf.com/best-sellers/beauty/sales-estimator/) | 43,950+ | 39,353+ | 12,100+ | $17.23 | [FBA Calc](https://parseshelf.com/best-sellers/beauty/fba-calculator/) |
+| [Grocery & Gourmet Food](https://parseshelf.com/best-sellers/grocery/sales-estimator/) | 33,300+ | 35,161+ | 9,150+ | $8.72 | [FBA Calc](https://parseshelf.com/best-sellers/grocery/fba-calculator/) |
+| [Office Products](https://parseshelf.com/best-sellers/office-products/sales-estimator/) | 27,950+ | 30,419+ | 7,700+ | $17.99 | [FBA Calc](https://parseshelf.com/best-sellers/office-products/fba-calculator/) |
+| [Home & Kitchen](https://parseshelf.com/best-sellers/home-garden/sales-estimator/) | 28,700+ | 28,368+ | 7,900+ | $23.99 | [FBA Calc](https://parseshelf.com/best-sellers/home-garden/fba-calculator/) |
+| [Pet Supplies](https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/) | 18,950+ | 18,988+ | 5,250+ | $14.99 | [FBA Calc](https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/) |
+| [Baby](https://parseshelf.com/best-sellers/baby-products/sales-estimator/) | 17,300+ | 17,738+ | 4,750+ | $20.65 | [FBA Calc](https://parseshelf.com/best-sellers/baby-products/fba-calculator/) |
+| [Tools & Home Improvement](https://parseshelf.com/best-sellers/hi/sales-estimator/) | 18,850+ | 14,395+ | 5,200+ | $17.99 | [FBA Calc](https://parseshelf.com/best-sellers/hi/fba-calculator/) |
+| [Patio, Lawn & Garden](https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/) | 10,650+ | 13,969+ | 2,950+ | $27.99 | [FBA Calc](https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/) |
+| [Sports & Outdoors](https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/) | 13,150+ | 12,082+ | 3,600+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/) |
+| [Toys & Games](https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/) | 16,400+ | 11,735+ | 4,500+ | $22.49 | [FBA Calc](https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/) |
+| [Kitchen & Dining](https://parseshelf.com/best-sellers/kitchen/sales-estimator/) | 11,700+ | 9,838+ | 3,200+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/kitchen/fba-calculator/) |
+| [Clothing, Shoes & Jewelry](https://parseshelf.com/best-sellers/fashion/sales-estimator/) | 8,200+ | 9,260+ | 2,250+ | $17.95 | [FBA Calc](https://parseshelf.com/best-sellers/fashion/fba-calculator/) |
+| [Industrial & Scientific](https://parseshelf.com/best-sellers/industrial/sales-estimator/) | 6,700+ | 9,252+ | 1,850+ | $14.99 | [FBA Calc](https://parseshelf.com/best-sellers/industrial/fba-calculator/) |
+| [Arts, Crafts & Sewing](https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/) | 7,750+ | 9,067+ | 2,150+ | $12.42 | [FBA Calc](https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/) |
 
 ## Top 20 Amazon Products ChatGPT Looked Up Most (Last 7 Days)
 
@@ -63,45 +63,45 @@ Because Amazon's `robots.txt` blocks ChatGPT's live browsing agent, ChatGPT read
 
 | # | ASIN | ChatGPT Lookups (7d) | Category Rank | Price | Product |
 |---:|---|---:|---|---:|---|
-| 1 | `B0BFC7WQ6R` | **174** | #2 Home Décor | $109.99 | [Amazon Echo Spot, Great for nightstands, offices and kitchens, Sm](https://parseshelf.com/best-sellers/asin/B0BFC7WQ6R/) |
-| 2 | `B0D6SX8VLQ` | **150** | #5 Home Audio & Theater | $119.99 | [Amazon Echo Dot Max (newest model), Alexa speaker with room-filli](https://parseshelf.com/best-sellers/asin/B0D6SX8VLQ/) |
-| 3 | `B0GV621HD7` | **143** | #41 Computers & Accessories | $249.99 | [Amazon Kindle Paperwhite Signature Edition 32GB (newest model), T](https://parseshelf.com/best-sellers/asin/B0GV621HD7/) |
-| 4 | `B08J8G3K3N` | **131** | #10 Bikes, Skates & Ride-Ons | $139.99 | [Step2 Up & Down Rapid Ride & Hide Roller Coaster Toy for Kids, 9 ](https://parseshelf.com/best-sellers/asin/B08J8G3K3N/) |
-| 5 | `B0C9MCCCS4` | **131** | #76 Building Supplies | $22.99 | [120W Solar Rechargeable 144 LED Work Light, 10000LM Flood Light (](https://parseshelf.com/best-sellers/asin/B0C9MCCCS4/) |
-| 6 | `B077PZLX6M` | **126** | #21 Industrial & Scientific | $9.99 | [DIYMAG Magnetic Hooks 20pcs 30lbs+ Cruise Essentials 2026 Magnet ](https://parseshelf.com/best-sellers/asin/B077PZLX6M/) |
-| 7 | `B0C7CZFN37` | **125** | #97 Baby Foods | $41.61 | [Pedialyte Electrolyte Solution, Strawberry, Hydration Drink, 12 b](https://parseshelf.com/best-sellers/asin/B0C7CZFN37/) |
-| 8 | `B07WSGBTQP` | **124** | #27 Novelty & More | $49.99 | [Funziez! Adult Onesie Halloween Costume One Piece Cosplay for Men](https://parseshelf.com/best-sellers/asin/B07WSGBTQP/) |
-| 9 | `B08GCXJ5JQ` | **124** | #89 Costumes & Accessories | — | [CHETOSHO Unicorn Hooded Onesie Girls Halloween One Piece Kids Cos](https://parseshelf.com/best-sellers/asin/B08GCXJ5JQ/) |
-| 10 | `B08L9JSC9F` | **124** | #29 Costumes & Accessories | $34.99 | [Funziez! Adult Slim One Piece Onesie Halloween Costume for Men an](https://parseshelf.com/best-sellers/asin/B08L9JSC9F/) |
-| 11 | `B0CDL7WDYL` | **124** | #70 Novelty & More | $39.99 | [ATOZ Onesie for Kids, Animal Pajamas Halloween Cosplay Costume Gi](https://parseshelf.com/best-sellers/asin/B0CDL7WDYL/) |
-| 12 | `B0D77M8GYY` | **124** | #41 Novelty & More | $32.99 | [COSUSKET Snug Fit Unisex Adult Onesie Pajamas, Flannel Cosplay An](https://parseshelf.com/best-sellers/asin/B0D77M8GYY/) |
-| 13 | `B0DZCRJS4V` | **124** | #100 Novelty & More | $29.99 | [JUOLOET Unisex Adult Onesie Pajamas Animal One Piece Snug Fit Hal](https://parseshelf.com/best-sellers/asin/B0DZCRJS4V/) |
-| 14 | `B0GWRYRKKD` | **124** | #17 Costumes & Accessories | $39.99 | [Funziez! Adult Slim One Piece Onesie Halloween Costume for Men an](https://parseshelf.com/best-sellers/asin/B0GWRYRKKD/) |
-| 15 | `B0BCR7M9KX` | **116** | #34 Digital Picture Frames | $179.99 | [Amazon Echo Hub (newest model), 8", Redesigned with customizable ](https://parseshelf.com/best-sellers/asin/B0BCR7M9KX/) |
-| 16 | `B0H9SYK5Q7` | **116** | #5 Fan Shop | — | [EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I Vi](https://parseshelf.com/best-sellers/asin/B0H9SYK5Q7/) |
-| 17 | `B0CLVTLNKK` | **113** | #99 Bass Guitars | $529.99 | [Ibanez SR Standard 5-string Electric Bass - Black Ice Frozen Matt](https://parseshelf.com/best-sellers/asin/B0CLVTLNKK/) |
+| 1 | `B0BFC7WQ6R` | **149** | #3 Home Décor | $109.99 | [Amazon Echo Spot, Great for nightstands, offices and kitchens, Sm](https://parseshelf.com/best-sellers/asin/B0BFC7WQ6R/) |
+| 2 | `B0GV621HD7` | **146** | #41 Computers & Accessories | $249.99 | [Amazon Kindle Paperwhite Signature Edition 32GB (newest model), T](https://parseshelf.com/best-sellers/asin/B0GV621HD7/) |
+| 3 | `B0C9MCCCS4` | **135** | #76 Building Supplies | $22.99 | [120W Solar Rechargeable 144 LED Work Light, 10000LM Flood Light (](https://parseshelf.com/best-sellers/asin/B0C9MCCCS4/) |
+| 4 | `B08J8G3K3N` | **133** | #6 Bikes, Skates & Ride-Ons | $139.99 | [Step2 Up & Down Rapid Ride & Hide Roller Coaster Toy for Kids, 9 ](https://parseshelf.com/best-sellers/asin/B08J8G3K3N/) |
+| 5 | `B0D6SX8VLQ` | **130** | #5 Home Audio & Theater | $119.99 | [Amazon Echo Dot Max (newest model), Alexa speaker with room-filli](https://parseshelf.com/best-sellers/asin/B0D6SX8VLQ/) |
+| 6 | `B077PZLX6M` | **127** | #13 Industrial & Scientific | $9.99 | [DIYMAG Magnetic Hooks 20pcs 30lbs+ Cruise Essentials 2026 Magnet ](https://parseshelf.com/best-sellers/asin/B077PZLX6M/) |
+| 7 | `B0C7CZFN37` | **124** | #97 Baby Foods | $41.61 | [Pedialyte Electrolyte Solution, Strawberry, Hydration Drink, 12 b](https://parseshelf.com/best-sellers/asin/B0C7CZFN37/) |
+| 8 | `B07WSGBTQP` | **123** | #27 Novelty & More | $49.99 | [Funziez! Adult Onesie Halloween Costume One Piece Cosplay for Men](https://parseshelf.com/best-sellers/asin/B07WSGBTQP/) |
+| 9 | `B08GCXJ5JQ` | **123** | #89 Costumes & Accessories | — | [CHETOSHO Unicorn Hooded Onesie Girls Halloween One Piece Kids Cos](https://parseshelf.com/best-sellers/asin/B08GCXJ5JQ/) |
+| 10 | `B08L9JSC9F` | **123** | #22 Costumes & Accessories | $34.99 | [Funziez! Adult Slim One Piece Onesie Halloween Costume for Men an](https://parseshelf.com/best-sellers/asin/B08L9JSC9F/) |
+| 11 | `B0CDL7WDYL` | **123** | #89 Novelty & More | $39.99 | [ATOZ Onesie for Kids, Animal Pajamas Halloween Cosplay Costume Gi](https://parseshelf.com/best-sellers/asin/B0CDL7WDYL/) |
+| 12 | `B0D77M8GYY` | **123** | #41 Novelty & More | $32.99 | [COSUSKET Snug Fit Unisex Adult Onesie Pajamas, Flannel Cosplay An](https://parseshelf.com/best-sellers/asin/B0D77M8GYY/) |
+| 13 | `B0DZCRJS4V` | **123** | #100 Novelty & More | $29.99 | [JUOLOET Unisex Adult Onesie Pajamas Animal One Piece Snug Fit Hal](https://parseshelf.com/best-sellers/asin/B0DZCRJS4V/) |
+| 14 | `B0GWRYRKKD` | **123** | #17 Costumes & Accessories | $39.99 | [Funziez! Adult Slim One Piece Onesie Halloween Costume for Men an](https://parseshelf.com/best-sellers/asin/B0GWRYRKKD/) |
+| 15 | `B0H9SYK5Q7` | **99** | #6 Fan Shop | — | [EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I Vi](https://parseshelf.com/best-sellers/asin/B0H9SYK5Q7/) |
+| 16 | `B0BCR7M9KX` | **98** | #36 Digital Picture Frames | $179.99 | [Amazon Echo Hub (newest model), 8", Redesigned with customizable ](https://parseshelf.com/best-sellers/asin/B0BCR7M9KX/) |
+| 17 | `B0CLVTLNKK` | **92** | #99 Bass Guitars | $529.99 | [Ibanez SR Standard 5-string Electric Bass - Black Ice Frozen Matt](https://parseshelf.com/best-sellers/asin/B0CLVTLNKK/) |
 | 18 | `B08SBRRMQF` | **89** | #100 Accessories | $12.99 | [Owala 2-in-1 Water Bottle Brush Cleaner and Water Bottle Straw Cl](https://parseshelf.com/best-sellers/asin/B08SBRRMQF/) |
-| 19 | `B00HFQQ0VU` | **85** | #4 Oral Care | $99.99 | [Waterpik Aquarius Countertop Water Flosser with 10 Settings, 7 Ti](https://parseshelf.com/best-sellers/asin/B00HFQQ0VU/) |
-| 20 | `B0HMZR8V75` | **69** | #28 Camera & Photo Products | $25.99 | [12x50 High Power HD Monocular Telescope with Phone Adapter & Trip](https://parseshelf.com/best-sellers/asin/B0HMZR8V75/) |
+| 19 | `B00KOSP454` | **85** | #28 Health Care | $6.99 | [CURAD Alcohol Prep Pads, 400 Count, Medium 70% Isopropyl Alcohol ](https://parseshelf.com/best-sellers/asin/B00KOSP454/) |
+| 20 | `B00HFQQ0VU` | **75** | #6 Oral Care | $99.99 | [Waterpik Aquarius Countertop Water Flosser with 10 Settings, 7 Ti](https://parseshelf.com/best-sellers/asin/B00HFQQ0VU/) |
 
 ## Top 15 Brands by Live ChatGPT Lookups & Top-100 Presence
 
 | Brand | Ranked Top-100 ASINs | Best Rank | ChatGPT Lookups (7d) |
 |---|---:|---:|---:|
-| [Medicube](https://parseshelf.com/best-sellers/brand/medicube/) | 16 | #1 | **221** |
-| [Apple](https://parseshelf.com/best-sellers/brand/apple/) | 80 | #1 | **152** |
-| [Crayola](https://parseshelf.com/best-sellers/brand/crayola/) | 21 | #3 | **140** |
-| [Step2](https://parseshelf.com/best-sellers/brand/step2/) | 4 | #10 | **132** |
-| [DIYMAG](https://parseshelf.com/best-sellers/brand/diymag/) | 1 | #21 | **126** |
-| [Funziez](https://parseshelf.com/best-sellers/brand/funziez/) | 1 | #29 | **124** |
-| [ATOZ](https://parseshelf.com/best-sellers/brand/atoz/) | 1 | #70 | **124** |
-| [Owala](https://parseshelf.com/best-sellers/brand/owala/) | 16 | #1 | **123** |
-| [Anker](https://parseshelf.com/best-sellers/brand/anker/) | 48 | #1 | **106** |
-| [Waterpik](https://parseshelf.com/best-sellers/brand/waterpik/) | 2 | #4 | **85** |
-| [LEGO](https://parseshelf.com/best-sellers/brand/lego/) | 82 | #1 | **76** |
-| [Premier Protein](https://parseshelf.com/best-sellers/brand/premier-protein/) | 8 | #1 | **75** |
-| [Samsung](https://parseshelf.com/best-sellers/brand/samsung/) | 84 | #1 | **75** |
-| [Fruit](https://parseshelf.com/best-sellers/brand/fruit/) | 13 | #7 | **70** |
-| [CURAD](https://parseshelf.com/best-sellers/brand/curad/) | 4 | #27 | **66** |
+| [Medicube](https://parseshelf.com/best-sellers/brand/medicube/) | 15 | #1 | **196** |
+| [Apple](https://parseshelf.com/best-sellers/brand/apple/) | 85 | #1 | **150** |
+| [Step2](https://parseshelf.com/best-sellers/brand/step2/) | 4 | #6 | **133** |
+| [DIYMAG](https://parseshelf.com/best-sellers/brand/diymag/) | 1 | #13 | **127** |
+| [Pedialyte](https://parseshelf.com/best-sellers/brand/pedialyte/) | 4 | #60 | **124** |
+| [Funziez](https://parseshelf.com/best-sellers/brand/funziez/) | 1 | #22 | **123** |
+| [ATOZ](https://parseshelf.com/best-sellers/brand/atoz/) | 1 | #89 | **123** |
+| [Crayola](https://parseshelf.com/best-sellers/brand/crayola/) | 23 | #3 | **121** |
+| [Anker](https://parseshelf.com/best-sellers/brand/anker/) | 45 | #1 | **115** |
+| [LEGO](https://parseshelf.com/best-sellers/brand/lego/) | 83 | #1 | **98** |
+| [CURAD](https://parseshelf.com/best-sellers/brand/curad/) | 4 | #28 | **87** |
+| [Premier Protein](https://parseshelf.com/best-sellers/brand/premier-protein/) | 7 | #1 | **77** |
+| [Samsung](https://parseshelf.com/best-sellers/brand/samsung/) | 86 | #1 | **75** |
+| [Waterpik](https://parseshelf.com/best-sellers/brand/waterpik/) | 2 | #6 | **75** |
+| [Bambu Lab](https://parseshelf.com/best-sellers/brand/bambu-lab/) | 6 | #4 | **66** |
 
 *Notes: Best Sellers ranks are observed public list positions on Amazon.com. Sales estimates are calibrated on observed public Amazon past-month unit floor badges (`bs_bought`). ChatGPT lookup counts reflect verified `ChatGPT-User` page fetches to ParseShelf, not recommendations or sales. ParseShelf is not affiliated with Amazon or OpenAI.*
