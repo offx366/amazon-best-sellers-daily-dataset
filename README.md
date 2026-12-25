@@ -1,6 +1,6 @@
 # Amazon US Best Sellers, Sales Benchmarks & ChatGPT Shopping Demand Daily Dataset (2026)
 
-Updated automatically every day from [ParseShelf](https://parseshelf.com/best-sellers/) (**Latest snapshot: `2026-12-24`**).
+Updated automatically every day from [ParseShelf](https://parseshelf.com/best-sellers/) (**Latest snapshot: `2026-12-25`**).
 
 ## Quick Start: Google Sheets (`=IMPORTDATA`) & Python (`pandas`)
 
@@ -41,21 +41,21 @@ This repository publishes free daily CSV datasets of:
 
 | Department | Rank #1 / mo | Top-10 Avg / mo | Rank #100 / mo | Median Price | FBA Fees |
 |---|---:|---:|---:|---:|---|
-| [Health & Household](https://parseshelf.com/best-sellers/hpc/sales-estimator/) | 96,350+ | 70,765+ | 26,550+ | $14.98 | [FBA Calc](https://parseshelf.com/best-sellers/hpc/fba-calculator/) |
-| [Beauty & Personal Care](https://parseshelf.com/best-sellers/beauty/sales-estimator/) | 60,400+ | 52,343+ | 16,650+ | $14.24 | [FBA Calc](https://parseshelf.com/best-sellers/beauty/fba-calculator/) |
-| [Home & Kitchen](https://parseshelf.com/best-sellers/home-garden/sales-estimator/) | 41,700+ | 40,383+ | 11,500+ | $22.04 | [FBA Calc](https://parseshelf.com/best-sellers/home-garden/fba-calculator/) |
-| [Grocery & Gourmet Food](https://parseshelf.com/best-sellers/grocery/sales-estimator/) | 36,050+ | 39,222+ | 9,950+ | $7.99 | [FBA Calc](https://parseshelf.com/best-sellers/grocery/fba-calculator/) |
-| [Office Products](https://parseshelf.com/best-sellers/office-products/sales-estimator/) | 29,150+ | 35,488+ | 8,000+ | $16.99 | [FBA Calc](https://parseshelf.com/best-sellers/office-products/fba-calculator/) |
-| [Toys & Games](https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/) | 31,100+ | 29,068+ | 8,550+ | $21.99 | [FBA Calc](https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/) |
-| [Sports & Outdoors](https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/) | 20,850+ | 23,443+ | 5,750+ | $18.99 | [FBA Calc](https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/) |
-| [Pet Supplies](https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/) | 18,650+ | 22,273+ | 5,150+ | $14.48 | [FBA Calc](https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/) |
-| [Kitchen & Dining](https://parseshelf.com/best-sellers/kitchen/sales-estimator/) | 17,450+ | 20,543+ | 4,800+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/kitchen/fba-calculator/) |
-| [Baby](https://parseshelf.com/best-sellers/baby-products/sales-estimator/) | 18,450+ | 20,408+ | 5,100+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/baby-products/fba-calculator/) |
-| [Tools & Home Improvement](https://parseshelf.com/best-sellers/hi/sales-estimator/) | 21,800+ | 17,900+ | 6,000+ | $16.99 | [FBA Calc](https://parseshelf.com/best-sellers/hi/fba-calculator/) |
-| [Arts, Crafts & Sewing](https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/) | 11,700+ | 15,815+ | 3,200+ | $11.11 | [FBA Calc](https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/) |
-| [Clothing, Shoes & Jewelry](https://parseshelf.com/best-sellers/fashion/sales-estimator/) | 13,850+ | 15,464+ | 3,800+ | $15.22 | [FBA Calc](https://parseshelf.com/best-sellers/fashion/fba-calculator/) |
-| [Patio, Lawn & Garden](https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/) | 12,450+ | 14,605+ | 3,400+ | $26.99 | [FBA Calc](https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/) |
-| [Automotive](https://parseshelf.com/best-sellers/automotive/sales-estimator/) | 9,500+ | 13,966+ | 2,600+ | $16.90 | [FBA Calc](https://parseshelf.com/best-sellers/automotive/fba-calculator/) |
+| [Health & Household](https://parseshelf.com/best-sellers/hpc/sales-estimator/) | 97,200+ | 71,386+ | 26,750+ | $14.99 | [FBA Calc](https://parseshelf.com/best-sellers/hpc/fba-calculator/) |
+| [Beauty & Personal Care](https://parseshelf.com/best-sellers/beauty/sales-estimator/) | 61,600+ | 53,657+ | 16,950+ | $14.90 | [FBA Calc](https://parseshelf.com/best-sellers/beauty/fba-calculator/) |
+| [Home & Kitchen](https://parseshelf.com/best-sellers/home-garden/sales-estimator/) | 43,100+ | 39,537+ | 11,900+ | $21.99 | [FBA Calc](https://parseshelf.com/best-sellers/home-garden/fba-calculator/) |
+| [Grocery & Gourmet Food](https://parseshelf.com/best-sellers/grocery/sales-estimator/) | 36,300+ | 39,244+ | 10,000+ | $7.49 | [FBA Calc](https://parseshelf.com/best-sellers/grocery/fba-calculator/) |
+| [Office Products](https://parseshelf.com/best-sellers/office-products/sales-estimator/) | 29,150+ | 35,500+ | 8,050+ | $16.99 | [FBA Calc](https://parseshelf.com/best-sellers/office-products/fba-calculator/) |
+| [Toys & Games](https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/) | 31,100+ | 29,414+ | 8,550+ | $20.99 | [FBA Calc](https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/) |
+| [Pet Supplies](https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/) | 18,750+ | 23,532+ | 5,150+ | $14.98 | [FBA Calc](https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/) |
+| [Sports & Outdoors](https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/) | 20,800+ | 20,961+ | 5,750+ | $18.99 | [FBA Calc](https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/) |
+| [Kitchen & Dining](https://parseshelf.com/best-sellers/kitchen/sales-estimator/) | 17,600+ | 20,827+ | 4,800+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/kitchen/fba-calculator/) |
+| [Baby](https://parseshelf.com/best-sellers/baby-products/sales-estimator/) | 18,450+ | 20,740+ | 5,100+ | $19.99 | [FBA Calc](https://parseshelf.com/best-sellers/baby-products/fba-calculator/) |
+| [Tools & Home Improvement](https://parseshelf.com/best-sellers/hi/sales-estimator/) | 21,550+ | 17,482+ | 5,950+ | $16.95 | [FBA Calc](https://parseshelf.com/best-sellers/hi/fba-calculator/) |
+| [Arts, Crafts & Sewing](https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/) | 11,700+ | 16,034+ | 3,200+ | $11.00 | [FBA Calc](https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/) |
+| [Clothing, Shoes & Jewelry](https://parseshelf.com/best-sellers/fashion/sales-estimator/) | 13,300+ | 15,246+ | 3,650+ | $14.99 | [FBA Calc](https://parseshelf.com/best-sellers/fashion/fba-calculator/) |
+| [Patio, Lawn & Garden](https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/) | 12,600+ | 14,990+ | 3,450+ | $26.96 | [FBA Calc](https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/) |
+| [Automotive](https://parseshelf.com/best-sellers/automotive/sales-estimator/) | 9,650+ | 14,189+ | 2,650+ | $16.94 | [FBA Calc](https://parseshelf.com/best-sellers/automotive/fba-calculator/) |
 
 ## Top 20 Amazon Products ChatGPT Looked Up Most (Last 7 Days)
 
@@ -63,45 +63,45 @@ Because Amazon's `robots.txt` blocks ChatGPT's live browsing agent, ChatGPT read
 
 | # | ASIN | ChatGPT Lookups (7d) | Category Rank | Price | Product |
 |---:|---|---:|---|---:|---|
-| 1 | `B0HKX1PZKB` | **162** | #88 Furniture | — | [YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo S](https://parseshelf.com/best-sellers/asin/B0HKX1PZKB/) |
-| 2 | `B0FH6YL3XC` | **159** | #3 Kitchen Utensils & Gadgets | $24.99 | [Astercook Bamboo Cutting Boards for Kitchen | Reversible boards w](https://parseshelf.com/best-sellers/asin/B0FH6YL3XC/) |
-| 3 | `B0F5W7BQ2G` | **157** | #19 Electronics for Kids | $299.99 | [Nex Playground - The Active Play System for Kids & Families + 12-](https://parseshelf.com/best-sellers/asin/B0F5W7BQ2G/) |
-| 4 | `B0HQ4L14HX` | **131** | #56 Irons & Steamers | $67.98 | [Lomexi Steamer for Clothes, 15s Fast Heat Up Travel Handheld Garm](https://parseshelf.com/best-sellers/asin/B0HQ4L14HX/) |
-| 5 | `B0FXJ8VZ39` | **126** | #3 Computers & Accessories | $119.99 | [Amazon Kindle 16GB (newest model), Now thinner, lighter, and fast](https://parseshelf.com/best-sellers/asin/B0FXJ8VZ39/) |
-| 6 | `B0GPZQZZ28` | **122** | #6 Potty Training | $16.99 | [Frida Drop Down Potty Training Seat for Toddlers & Kids, Easy to ](https://parseshelf.com/best-sellers/asin/B0GPZQZZ28/) |
-| 7 | `B01HRCU3SW` | **116** | #10 Tools & Home Improvement | $17.99 | [RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Scre](https://parseshelf.com/best-sellers/asin/B01HRCU3SW/) |
-| 8 | `B0D22TGD88` | **112** | #96 Kitchen & Dining | $35.99 | [TRAVELISIMO Electric Lunch Box for Adults 100W Heated Lunch Box F](https://parseshelf.com/best-sellers/asin/B0D22TGD88/) |
-| 9 | `B0DZFGTCLR` | **110** | #5 Home Décor | $18.99 | [Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts fo](https://parseshelf.com/best-sellers/asin/B0DZFGTCLR/) |
-| 10 | `B07Z5LGZJM` | **109** | #53 Bedding | $29.99 | [Waitu Wearable Blanket Sweatshirt Gifts for Women and Men, Warm a](https://parseshelf.com/best-sellers/asin/B07Z5LGZJM/) |
-| 11 | `B077PZLX6M` | **104** | #47 Industrial & Scientific | $9.99 | [DIYMAG Magnetic Hooks 20pcs 30lbs+ Cruise Essentials 2027 Magnet ](https://parseshelf.com/best-sellers/asin/B077PZLX6M/) |
-| 12 | `B01ECMRFTA` | **98** | #22 Interior Accessories | $45.99 | [Car Trunk Organizer for SUV & Truck Cargo Storage, Large, Black |](https://parseshelf.com/best-sellers/asin/B01ECMRFTA/) |
-| 13 | `B07K6YKZBK` | **98** | #7 Exterior Accessories | $24.99 | [EcoNour Windshield Cover for Ice and Snow, Car Front Window Snow ](https://parseshelf.com/best-sellers/asin/B07K6YKZBK/) |
-| 14 | `B096S3QHWL` | **98** | #40 Cats | $19.54 | [Mora Pets Self Warming Cat Bed Self Heating Cat Dog Mat Pet Pad E](https://parseshelf.com/best-sellers/asin/B096S3QHWL/) |
-| 15 | `B0764HS4SL` | **96** | #2 Kitchen Utensils & Gadgets | $29.99 | [Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Ki](https://parseshelf.com/best-sellers/asin/B0764HS4SL/) |
-| 16 | `B0HTQDF4XP` | **96** | #78 Dogs | $17.09 | [PFOXAD Interactive Dog Toy Ball, Automatic Moving Dog Toys with R](https://parseshelf.com/best-sellers/asin/B0HTQDF4XP/) |
-| 17 | `B0BLXZ4YBJ` | **92** | #6 Hair Care | $9.99 | [YANIBEST Adjustable Soft Satin Bonnet Sleeping Reduce Frizz, Doub](https://parseshelf.com/best-sellers/asin/B0BLXZ4YBJ/) |
-| 18 | `B0FKLYKC9N` | **89** | #41 Sports & Outdoors | $26.99 | [DeeKom Rechargeable Hand Warmers 2 Pack,15H*2 Long Safe Heat | 60](https://parseshelf.com/best-sellers/asin/B0FKLYKC9N/) |
-| 19 | `B0BYD5XB67` | **84** | #10 Car Care | $29.88 | [KMM Handheld Car Vacuum Cleaner, Hand Held Vacuum Cleaner and Air](https://parseshelf.com/best-sellers/asin/B0BYD5XB67/) |
-| 20 | `B0D2W5VW9V` | **84** | #36 Baby Care | $6.99 | [3 Pack Ring Teether Silicone Baby Teether Toys, Teething Toys Rin](https://parseshelf.com/best-sellers/asin/B0D2W5VW9V/) |
+| 1 | `B0HKX1PZKB` | **165** | #88 Furniture | — | [YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo S](https://parseshelf.com/best-sellers/asin/B0HKX1PZKB/) |
+| 2 | `B0FH6YL3XC` | **158** | #5 Kitchen Utensils & Gadgets | $24.99 | [Astercook Bamboo Cutting Boards for Kitchen | Reversible boards w](https://parseshelf.com/best-sellers/asin/B0FH6YL3XC/) |
+| 3 | `B0F5W7BQ2G` | **154** | #13 Electronics for Kids | $349.99 | [Nex Playground - The Active Play System for Kids & Families + 12-](https://parseshelf.com/best-sellers/asin/B0F5W7BQ2G/) |
+| 4 | `B0FXJ8VZ39` | **129** | #3 Computers & Accessories | $119.99 | [Amazon Kindle 16GB (newest model), Now thinner, lighter, and fast](https://parseshelf.com/best-sellers/asin/B0FXJ8VZ39/) |
+| 5 | `B01HRCU3SW` | **119** | #13 Tools & Home Improvement | $17.99 | [RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Scre](https://parseshelf.com/best-sellers/asin/B01HRCU3SW/) |
+| 6 | `B0DZFGTCLR` | **113** | #6 Home Décor | $18.99 | [Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts fo](https://parseshelf.com/best-sellers/asin/B0DZFGTCLR/) |
+| 7 | `B0D22TGD88` | **108** | #96 Kitchen & Dining | $35.99 | [TRAVELISIMO Electric Lunch Box for Adults 100W Heated Lunch Box F](https://parseshelf.com/best-sellers/asin/B0D22TGD88/) |
+| 8 | `B0HQ4L14HX` | **107** | #56 Irons & Steamers | $67.98 | [Lomexi Steamer for Clothes, 15s Fast Heat Up Travel Handheld Garm](https://parseshelf.com/best-sellers/asin/B0HQ4L14HX/) |
+| 9 | `B0764HS4SL` | **100** | #2 Kitchen Utensils & Gadgets | $29.99 | [Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Ki](https://parseshelf.com/best-sellers/asin/B0764HS4SL/) |
+| 10 | `B07Z5LGZJM` | **99** | #62 Bedding | $29.99 | [Waitu Wearable Blanket Sweatshirt Gifts for Women and Men, Warm a](https://parseshelf.com/best-sellers/asin/B07Z5LGZJM/) |
+| 11 | `B0GPZQZZ28` | **99** | #6 Potty Training | $16.99 | [Frida Drop Down Potty Training Seat for Toddlers & Kids, Easy to ](https://parseshelf.com/best-sellers/asin/B0GPZQZZ28/) |
+| 12 | `B07K6YKZBK` | **97** | #6 Exterior Accessories | $24.99 | [EcoNour Windshield Cover for Ice and Snow, Car Front Window Snow ](https://parseshelf.com/best-sellers/asin/B07K6YKZBK/) |
+| 13 | `B01ECMRFTA` | **96** | #22 Interior Accessories | $33.99 | [Car Trunk Organizer for SUV & Truck Cargo Storage, Large, Black |](https://parseshelf.com/best-sellers/asin/B01ECMRFTA/) |
+| 14 | `B096S3QHWL` | **94** | #45 Cats | $19.54 | [Mora Pets Self Warming Cat Bed Self Heating Cat Dog Mat Pet Pad E](https://parseshelf.com/best-sellers/asin/B096S3QHWL/) |
+| 15 | `B0HTQDF4XP` | **94** | #78 Dogs | $17.09 | [PFOXAD Interactive Dog Toy Ball, Automatic Moving Dog Toys with R](https://parseshelf.com/best-sellers/asin/B0HTQDF4XP/) |
+| 16 | `B0BLXZ4YBJ` | **90** | #6 Hair Care | $9.99 | [YANIBEST Adjustable Soft Satin Bonnet Sleeping Reduce Frizz, Doub](https://parseshelf.com/best-sellers/asin/B0BLXZ4YBJ/) |
+| 17 | `B0FKLYKC9N` | **89** | #35 Sports & Outdoors | $26.99 | [DeeKom Rechargeable Hand Warmers 2 Pack,15H*2 Long Safe Heat | 60](https://parseshelf.com/best-sellers/asin/B0FKLYKC9N/) |
+| 18 | `B0GCM26PJW` | **87** | #32 Salon & Spa Equipment | $65.54 | [Massage Headrest for Bed, Massage Face Cradle at Home Adjustable ](https://parseshelf.com/best-sellers/asin/B0GCM26PJW/) |
+| 19 | `B00BAGTNAQ` | **85** | #85 Cats | $24.99 | [ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Ro](https://parseshelf.com/best-sellers/asin/B00BAGTNAQ/) |
+| 20 | `B0D2W5VW9V` | **84** | #39 Baby Care | $6.99 | [3 Pack Ring Teether Silicone Baby Teether Toys, Teething Toys Rin](https://parseshelf.com/best-sellers/asin/B0D2W5VW9V/) |
 
 ## Top 15 Brands by Live ChatGPT Lookups & Top-100 Presence
 
 | Brand | Ranked Top-100 ASINs | Best Rank | ChatGPT Lookups (7d) |
 |---|---:|---:|---:|
-| [Medicube](https://parseshelf.com/best-sellers/brand/medicube/) | 12 | #2 | **207** |
-| [Apple](https://parseshelf.com/best-sellers/brand/apple/) | 101 | #1 | **200** |
-| [Frida](https://parseshelf.com/best-sellers/brand/frida/) | 15 | #6 | **188** |
-| [Astercook](https://parseshelf.com/best-sellers/brand/astercook/) | 9 | #2 | **186** |
-| [Nex Playground](https://parseshelf.com/best-sellers/brand/nex-playground/) | 1 | #19 | **157** |
-| [LEGO](https://parseshelf.com/best-sellers/brand/lego/) | 68 | #3 | **152** |
-| [Scotch](https://parseshelf.com/best-sellers/brand/scotch/) | 26 | #1 | **137** |
-| [Anker](https://parseshelf.com/best-sellers/brand/anker/) | 33 | #1 | **118** |
-| [RAK](https://parseshelf.com/best-sellers/brand/rak/) | 1 | #10 | **116** |
-| [Melissa & Doug](https://parseshelf.com/best-sellers/brand/melissa-doug/) | 29 | #3 | **112** |
-| [TRAVELISIMO](https://parseshelf.com/best-sellers/brand/travelisimo/) | 1 | #96 | **112** |
-| [Innqoo](https://parseshelf.com/best-sellers/brand/innqoo/) | 1 | #5 | **110** |
-| [Bedsure](https://parseshelf.com/best-sellers/brand/bedsure/) | 19 | #3 | **109** |
-| [Waitu](https://parseshelf.com/best-sellers/brand/waitu/) | 1 | #53 | **109** |
-| [Massage](https://parseshelf.com/best-sellers/brand/massage/) | 8 | #17 | **105** |
+| [Medicube](https://parseshelf.com/best-sellers/brand/medicube/) | 13 | #2 | **226** |
+| [Apple](https://parseshelf.com/best-sellers/brand/apple/) | 99 | #1 | **225** |
+| [Astercook](https://parseshelf.com/best-sellers/brand/astercook/) | 9 | #2 | **183** |
+| [LEGO](https://parseshelf.com/best-sellers/brand/lego/) | 70 | #3 | **171** |
+| [Frida](https://parseshelf.com/best-sellers/brand/frida/) | 17 | #6 | **164** |
+| [Scotch](https://parseshelf.com/best-sellers/brand/scotch/) | 27 | #1 | **161** |
+| [Nex Playground](https://parseshelf.com/best-sellers/brand/nex-playground/) | 1 | #13 | **154** |
+| [Anker](https://parseshelf.com/best-sellers/brand/anker/) | 34 | #1 | **134** |
+| [Melissa & Doug](https://parseshelf.com/best-sellers/brand/melissa-doug/) | 28 | #3 | **123** |
+| [Veken](https://parseshelf.com/best-sellers/brand/veken/) | 10 | #12 | **121** |
+| [RAK](https://parseshelf.com/best-sellers/brand/rak/) | 1 | #13 | **119** |
+| [Innqoo](https://parseshelf.com/best-sellers/brand/innqoo/) | 1 | #6 | **113** |
+| [Bedsure](https://parseshelf.com/best-sellers/brand/bedsure/) | 18 | #3 | **109** |
+| [EcoNour](https://parseshelf.com/best-sellers/brand/econour/) | 5 | #2 | **101** |
+| [Fullstar](https://parseshelf.com/best-sellers/brand/fullstar/) | 1 | #2 | **100** |
 
 *Notes: Best Sellers ranks are observed public list positions on Amazon.com. Sales estimates are calibrated on observed public Amazon past-month unit floor badges (`bs_bought`). ChatGPT lookup counts reflect verified `ChatGPT-User` page fetches to ParseShelf, not recommendations or sales. ParseShelf is not affiliated with Amazon or OpenAI.*
