@@ -1,23 +1,23 @@
 department,name,category_count,rank1_est_monthly_units,top10_avg_monthly_units,rank100_est_monthly_units,rank1000_est_monthly_units,median_price_usd,referral_fee_pct,observed_bought_badges,sales_estimator_url,fba_calculator_url
-hpc,Health & Household,10,96350,71000,26550,13950,14.99,15,401,https://parseshelf.com/best-sellers/hpc/sales-estimator/,https://parseshelf.com/best-sellers/hpc/fba-calculator/
-beauty,Beauty & Personal Care,10,61450,53847,16900,8900,14.11,15,388,https://parseshelf.com/best-sellers/beauty/sales-estimator/,https://parseshelf.com/best-sellers/beauty/fba-calculator/
-grocery,Grocery & Gourmet Food,9,35750,38576,9850,5150,8.35,15,289,https://parseshelf.com/best-sellers/grocery/sales-estimator/,https://parseshelf.com/best-sellers/grocery/fba-calculator/
-home-garden,Home & Kitchen,10,42000,37691,11550,6050,22.91,15,434,https://parseshelf.com/best-sellers/home-garden/sales-estimator/,https://parseshelf.com/best-sellers/home-garden/fba-calculator/
-office-products,Office Products,8,28050,36051,7700,4050,16.98,15,362,https://parseshelf.com/best-sellers/office-products/sales-estimator/,https://parseshelf.com/best-sellers/office-products/fba-calculator/
-toys-and-games,Toys & Games,10,31200,32138,8600,4500,19.99,15,429,https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/,https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/
-pet-supplies,Pet Supplies,8,18600,23810,5100,2700,15.99,15,257,https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/,https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/
-baby-products,Baby,10,18300,21758,5050,2650,19.99,15,387,https://parseshelf.com/best-sellers/baby-products/sales-estimator/,https://parseshelf.com/best-sellers/baby-products/fba-calculator/
-sporting-goods,Sports & Outdoors,9,18950,21168,5200,2750,19.69,15,347,https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/,https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/
-kitchen,Kitchen & Dining,10,16800,20954,4600,2450,19.99,15,426,https://parseshelf.com/best-sellers/kitchen/sales-estimator/,https://parseshelf.com/best-sellers/kitchen/fba-calculator/
-hi,Tools & Home Improvement,10,21700,17634,6000,3150,15.99,15,423,https://parseshelf.com/best-sellers/hi/sales-estimator/,https://parseshelf.com/best-sellers/hi/fba-calculator/
-lawn-garden,"Patio, Lawn & Garden",10,12550,15799,3450,1800,24.99,15,380,https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/,https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/
-fashion,"Clothing, Shoes & Jewelry",9,12500,15262,3450,1800,15.99,17,315,https://parseshelf.com/best-sellers/fashion/sales-estimator/,https://parseshelf.com/best-sellers/fashion/fba-calculator/
-arts-crafts,"Arts, Crafts & Sewing",9,11700,15233,3200,1700,9.99,15,319,https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/,https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/
-automotive,Automotive,9,9800,13542,2700,1400,16.99,12,319,https://parseshelf.com/best-sellers/automotive/sales-estimator/,https://parseshelf.com/best-sellers/automotive/fba-calculator/
-industrial,Industrial & Scientific,9,7950,11105,1650,740,13.99,12,329,https://parseshelf.com/best-sellers/industrial/sales-estimator/,https://parseshelf.com/best-sellers/industrial/fba-calculator/
-electronics,Electronics,9,19850,9557,5450,2850,25.00,8,409,https://parseshelf.com/best-sellers/electronics/sales-estimator/,https://parseshelf.com/best-sellers/electronics/fba-calculator/
-appliances,Appliances,9,1850,9147,350,150,159.99,15,204,https://parseshelf.com/best-sellers/appliances/sales-estimator/,https://parseshelf.com/best-sellers/appliances/fba-calculator/
-pc,Computers & Accessories,9,10650,7206,1900,800,74.00,8,339,https://parseshelf.com/best-sellers/pc/sales-estimator/,https://parseshelf.com/best-sellers/pc/fba-calculator/
-wireless,Cell Phones & Accessories,5,8250,6864,2250,1200,16.99,15,192,https://parseshelf.com/best-sellers/wireless/sales-estimator/,https://parseshelf.com/best-sellers/wireless/fba-calculator/
-musical-instruments,Musical Instruments,9,3750,6545,1050,540,51.08,15,290,https://parseshelf.com/best-sellers/musical-instruments/sales-estimator/,https://parseshelf.com/best-sellers/musical-instruments/fba-calculator/
-photo,Camera & Photo Products,9,3550,5179,840,410,64.00,8,305,https://parseshelf.com/best-sellers/photo/sales-estimator/,https://parseshelf.com/best-sellers/photo/fba-calculator/
+hpc,Health & Household,10,97250,72349,26800,14050,14.98,15,398,https://parseshelf.com/best-sellers/hpc/sales-estimator/,https://parseshelf.com/best-sellers/hpc/fba-calculator/
+beauty,Beauty & Personal Care,10,62500,54310,17200,9050,13.69,15,383,https://parseshelf.com/best-sellers/beauty/sales-estimator/,https://parseshelf.com/best-sellers/beauty/fba-calculator/
+home-garden,Home & Kitchen,10,42900,38391,11800,6200,21.99,15,420,https://parseshelf.com/best-sellers/home-garden/sales-estimator/,https://parseshelf.com/best-sellers/home-garden/fba-calculator/
+grocery,Grocery & Gourmet Food,9,35700,38294,9850,5150,7.63,15,286,https://parseshelf.com/best-sellers/grocery/sales-estimator/,https://parseshelf.com/best-sellers/grocery/fba-calculator/
+office-products,Office Products,8,28200,34557,7750,4100,16.86,15,358,https://parseshelf.com/best-sellers/office-products/sales-estimator/,https://parseshelf.com/best-sellers/office-products/fba-calculator/
+toys-and-games,Toys & Games,10,31900,32424,8800,4600,19.99,15,428,https://parseshelf.com/best-sellers/toys-and-games/sales-estimator/,https://parseshelf.com/best-sellers/toys-and-games/fba-calculator/
+pet-supplies,Pet Supplies,8,18600,23734,5100,2700,15.97,15,256,https://parseshelf.com/best-sellers/pet-supplies/sales-estimator/,https://parseshelf.com/best-sellers/pet-supplies/fba-calculator/
+sporting-goods,Sports & Outdoors,9,20050,23104,5500,2900,18.99,15,327,https://parseshelf.com/best-sellers/sporting-goods/sales-estimator/,https://parseshelf.com/best-sellers/sporting-goods/fba-calculator/
+kitchen,Kitchen & Dining,10,17500,21443,4700,2450,18.99,15,423,https://parseshelf.com/best-sellers/kitchen/sales-estimator/,https://parseshelf.com/best-sellers/kitchen/fba-calculator/
+baby-products,Baby,10,18300,20707,5050,2650,19.99,15,380,https://parseshelf.com/best-sellers/baby-products/sales-estimator/,https://parseshelf.com/best-sellers/baby-products/fba-calculator/
+hi,Tools & Home Improvement,10,21600,17588,5950,3100,15.96,15,420,https://parseshelf.com/best-sellers/hi/sales-estimator/,https://parseshelf.com/best-sellers/hi/fba-calculator/
+fashion,"Clothing, Shoes & Jewelry",9,13400,15973,3700,1950,15.86,17,310,https://parseshelf.com/best-sellers/fashion/sales-estimator/,https://parseshelf.com/best-sellers/fashion/fba-calculator/
+lawn-garden,"Patio, Lawn & Garden",10,12700,15266,3500,1850,23.99,15,371,https://parseshelf.com/best-sellers/lawn-garden/sales-estimator/,https://parseshelf.com/best-sellers/lawn-garden/fba-calculator/
+arts-crafts,"Arts, Crafts & Sewing",9,11200,14520,3100,1600,9.99,15,314,https://parseshelf.com/best-sellers/arts-crafts/sales-estimator/,https://parseshelf.com/best-sellers/arts-crafts/fba-calculator/
+automotive,Automotive,9,9650,13667,2650,1400,16.14,12,319,https://parseshelf.com/best-sellers/automotive/sales-estimator/,https://parseshelf.com/best-sellers/automotive/fba-calculator/
+industrial,Industrial & Scientific,9,7300,10160,1750,860,13.99,12,322,https://parseshelf.com/best-sellers/industrial/sales-estimator/,https://parseshelf.com/best-sellers/industrial/fba-calculator/
+electronics,Electronics,9,19900,9494,5500,2900,23.86,8,412,https://parseshelf.com/best-sellers/electronics/sales-estimator/,https://parseshelf.com/best-sellers/electronics/fba-calculator/
+appliances,Appliances,9,2300,9331,300,110,159.99,15,197,https://parseshelf.com/best-sellers/appliances/sales-estimator/,https://parseshelf.com/best-sellers/appliances/fba-calculator/
+pc,Computers & Accessories,9,10350,7701,2000,870,72.97,8,343,https://parseshelf.com/best-sellers/pc/sales-estimator/,https://parseshelf.com/best-sellers/pc/fba-calculator/
+wireless,Cell Phones & Accessories,5,8350,6911,2300,1200,16.99,15,194,https://parseshelf.com/best-sellers/wireless/sales-estimator/,https://parseshelf.com/best-sellers/wireless/fba-calculator/
+musical-instruments,Musical Instruments,9,3950,6367,1100,570,49.99,15,288,https://parseshelf.com/best-sellers/musical-instruments/sales-estimator/,https://parseshelf.com/best-sellers/musical-instruments/fba-calculator/
+photo,Camera & Photo Products,9,3750,5041,820,380,63.99,8,299,https://parseshelf.com/best-sellers/photo/sales-estimator/,https://parseshelf.com/best-sellers/photo/fba-calculator/
